@@ -1,0 +1,358 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SAGE · Panel del centro</title>
+
+    <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  </head>
+  <body class="min-h-screen bg-[#19211D] text-[#F0F3F1] leading-normal antialiased font-['Segoe_UI',Arial,sans-serif]" >
+    <a
+      class="fixed left-4 z-50 px-4 py-3 -top-20 bg-[#F0F3F1] text-[#111513] underline focus:top-4 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#E5AC68]"
+      href="#contenido"
+    >
+      Saltar al contenido
+    </a>
+
+    <div class="grid grid-cols-1 min-[992px]:grid-cols-12">
+      <aside
+        class="flex flex-wrap items-center justify-between gap-5 p-6 bg-[#111513] border-r border-[#29342D] min-[992px]:fixed min-[992px]:inset-y-0 min-[992px]:left-0 min-[992px]:w-1/6 min-[992px]:flex-col min-[992px]:items-stretch min-[992px]:justify-start min-[992px]:gap-0 min-[992px]:overflow-y-auto"
+        aria-label="Menu principal"
+      >
+        <div>
+          <a
+            class="block w-fit text-[2.5rem] font-bold leading-none tracking-tight focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#E5AC68]"
+            href="#contenido"
+            aria-label="SAGE, inicio"
+          >
+            SAGE
+          </a>
+          <p class="mt-2 text-sm leading-normal text-[#C4CEC7] min-[992px]:mb-10">AulaEstudio</p>
+        </div>
+
+        <nav class="w-full order-3 min-[992px]:order-none" aria-label="Secciones">
+          <ul class="flex gap-2 min-[992px]:flex-col">
+            <li class="min-w-0 flex-1 min-[992px]:flex-none">
+              <a
+                class="flex items-center justify-center gap-2 px-2 py-3 transition-colors duration-300 from-[#27382D] to-[#2B3D32] rounded-md border text-sm leading-normal bg-[#27382D] bg-gradient-to-r border-[#3C5143] text-[#F0F3F1] font-semibold hover:bg-[#27332D] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#E5AC68] min-[992px]:justify-start min-[992px]:gap-3 min-[992px]:px-3"
+                href="#contenido"
+                aria-current="page"
+              >
+                <svg class="w-6 h-6 shrink-0 max-[359px]:hidden" viewBox="0 0 24 24" aria-hidden="true"
+                  fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"
+                >
+                  <path d="m3 10 9-7 9 7M5 9v12h5v-7h4v7h5V9" />
+                </svg>
+                <span>Resumen</span>
+              </a>
+            </li>
+            <li class="min-w-0 flex-1 min-[992px]:flex-none">
+              <a
+                class="flex items-center justify-center gap-2 px-2 py-3 transition-colors duration-300 rounded-md border text-sm leading-normal border-transparent text-[#C4CEC7] hover:bg-[#27332D] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#E5AC68] min-[992px]:justify-start min-[992px]:gap-3 min-[992px]:px-3"
+                href="#matricula"
+              >
+                <svg class="w-6 h-6 shrink-0 max-[359px]:hidden" viewBox="0 0 24 24" aria-hidden="true"
+                  fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"
+                >
+                  <path d="m2 8 10-5 10 5-10 5L2 8ZM6 10v7c4 3 8 3 12 0v-7M22 8v8" />
+                </svg>
+                <span>Matricula</span>
+              </a>
+            </li>
+            <li class="min-w-0 flex-1 min-[992px]:flex-none">
+              <a
+                class="flex items-center justify-center gap-2 px-2 py-3 transition-colors duration-300 rounded-md border text-sm leading-normal border-transparent text-[#C4CEC7] hover:bg-[#27332D] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#E5AC68] min-[992px]:justify-start min-[992px]:gap-3 min-[992px]:px-3"
+                href="#"
+                aria-label="Asistencia, seccion simulada"
+              >
+                <svg class="w-6 h-6 shrink-0 max-[359px]:hidden" viewBox="0 0 24 24" aria-hidden="true"
+                  fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"
+                >
+                  <rect x="3" y="5" width="18" height="16" rx="2" />
+                  <path d="M7 2v6M17 2v6M3 11h18" />
+                </svg>
+                <span>Asistencia</span>
+              </a>
+            </li>
+          </ul>
+        </nav>
+        <div
+          class="flex items-center gap-3 min-[992px]:mt-auto min-[992px]:pt-5"
+        >
+          <svg
+            class="shrink-0 hidden w-9 h-9 p-2 rounded-full border border-[#3B4B41] text-[#C4CEC7] min-[992px]:block"
+            viewBox="0 0 24 24"
+            aria-hidden="true"
+            fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"
+          >
+            <circle cx="12" cy="7" r="4" />
+            <path d="M3 22v-3a6 6 0 0 1 6-6h6a6 6 0 0 1 6 6v3" />
+          </svg>
+          <div class="min-w-0">
+            <p class="mb-1 text-sm font-semibold leading-normal">Emilio Corbacho</p>
+            <p class="flex items-center gap-2 text-[.8125rem] leading-normal text-[#C4CEC7]">
+              <span class="w-2 h-2 rounded-full bg-[#79CB88]" aria-hidden="true"></span>
+              Conectado
+            </p>
+          </div>
+        </div>
+      </aside>
+
+      <main class="min-w-0 p-6 min-[992px]:col-span-7 min-[992px]:col-start-3" id="contenido" tabindex="-1">
+        <header class="flex items-center justify-between gap-4 mb-6 pb-6">
+          <h1 class="text-2xl min-[992px]:text-3xl min-[992px]:leading-tight font-bold leading-tight tracking-tight">
+            Panel del centro
+          </h1>
+          <a
+            class="relative grid place-items-center shrink-0 w-11 h-11 mr-1 rounded-lg border border-[#8B7045] bg-[#373327] text-[#E5AC68] shadow-[0_0_16px_#E5AC6820] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#E5AC68]"
+            href="#notificaciones"
+            aria-label="Ver notificaciones: 7 nuevas"
+          >
+            <svg class="w-6 h-6 shrink-0" viewBox="0 0 24 24" aria-hidden="true"
+              fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"
+            >
+              <path d="M5 9a7 7 0 0 1 14 0v5l3 5H2l3-5V9ZM10 22h4M12 1V0" />
+            </svg>
+            <span
+              class="absolute grid place-items-center w-5 h-5 -top-1.5 -right-1.5 rounded-full bg-[#E5AC68] text-[#111513] text-[.6875rem] font-bold border-2 border-[#19211D]"
+              aria-hidden="true"
+            >
+              7
+            </span>
+          </a>
+        </header>
+
+        <section class="grid grid-cols-1 gap-4 mb-4 md:grid-cols-3" aria-label="Indicadores del centro">
+          <article class="min-w-0 p-6 bg-[#27332D] rounded-lg border border-[#36443B]">
+            <h2 class="min-h-[2.625rem] mb-1.5 text-sm font-medium leading-[1.2] text-[#C4CEC7]">
+              Total de alumnos
+            </h2>
+            <p
+              class="min-h-[3.125rem] text-3xl xl:text-4xl xl:leading-tight font-bold leading-tight tracking-tight tabular-nums"
+            >
+              1.284
+            </p>
+          </article>
+          <article class="min-w-0 p-6 bg-[#27332D] rounded-lg border border-[#36443B]">
+            <h2 class="min-h-[2.625rem] mb-1.5 text-sm font-medium leading-[1.2] text-[#C4CEC7]">
+              Tasa de exito
+            </h2>
+            <p
+              class="min-h-[3.125rem] text-3xl xl:text-4xl xl:leading-tight font-bold leading-tight tracking-tight tabular-nums"
+            >
+              83,7 %
+            </p>
+          </article>
+          <article class="min-w-0 p-6 bg-[#27332D] rounded-lg border border-[#36443B]">
+            <h2 class="min-h-[2.625rem] mb-1.5 text-sm font-medium leading-[1.2] text-[#C4CEC7]">
+              Alertas activas
+            </h2>
+            <p
+              class="min-h-[3.125rem] text-3xl xl:text-4xl xl:leading-tight font-bold leading-tight tracking-tight tabular-nums"
+            >
+              <span class="inline-block px-2 py-1 bg-[#E5AC68] text-[#111513] rounded-md text-[.85em] leading-none" >
+                07
+              </span>
+            </p>
+          </article>
+        </section>
+
+        <section
+          class="p-6 mb-4 min-w-0 bg-[#27332D] rounded-lg border border-[#36443B]"
+          aria-labelledby="titulo-rendimiento"
+        >
+          <h2 class="mb-6 text-lg font-semibold leading-tight tracking-tight" id="titulo-rendimiento">
+            Evolucion del rendimiento
+          </h2>
+          <figure>
+            <picture>
+              <source media="(max-width: 767.98px)" srcset="assets/rendimiento-movil.svg" width="400" height="300" />
+              <img
+                class="block w-full h-auto rounded"
+                src="assets/rendimiento.svg"
+                width="1200"
+                height="400"
+                alt="Exito por trimestre"
+              />
+            </picture>
+          </figure>
+        </section>
+
+        <section
+          class="p-6 min-w-0 bg-[#27332D] rounded-lg border border-[#36443B] scroll-mt-6"
+          id="matricula"
+          aria-labelledby="titulo-ciclos"
+        >
+          <h2 class="mb-6 text-lg font-semibold leading-tight tracking-tight" id="titulo-ciclos">
+            Ciclos formativos
+          </h2>
+          <div
+            class="relative overflow-x-auto overflow-y-hidden focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#E5AC68]"
+            role="region"
+            aria-label="Matricula, asistencia y resultados por ciclo"
+            tabindex="0"
+          >
+            <table class="w-full min-w-[34rem] text-sm leading-normal text-right tabular-nums">
+              <caption class="sr-only">
+                Datos simulados. Alumnado matriculado, porcentaje de asistencia y tasa de exito de
+                cuatro ciclos formativos.
+              </caption>
+              <thead class="bg-[#2E3D33] text-[#C4CEC7] whitespace-nowrap">
+                <tr>
+                  <th scope="col" class="px-4 py-3 border-b border-[#3B4B41] font-medium text-left">
+                    Ciclo formativo
+                  </th>
+                  <th scope="col" class="px-4 py-3 border-b border-[#3B4B41] font-medium">
+                    Alumnos (total)
+                  </th>
+                  <th scope="col" class="px-4 py-3 border-b border-[#3B4B41] font-medium">
+                    Asistencia
+                  </th>
+                  <th scope="col" class="px-4 py-3 border-b border-[#3B4B41] font-medium">
+                    Tasa de exito
+                  </th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr class="hover:bg-[#2C3B31]">
+                  <th scope="row" class="min-w-40 px-4 py-3 border-b border-[#3B4B41] font-normal text-left" >
+                    Desarrollo de Aplicaciones Web (GS)
+                  </th>
+                  <td class="px-4 py-3 border-b border-[#3B4B41] whitespace-nowrap">348</td>
+                  <td class="px-4 py-3 border-b border-[#3B4B41] whitespace-nowrap">94,2 %</td>
+                  <td class="px-4 py-3 border-b border-[#3B4B41] whitespace-nowrap">88,8 %</td>
+                </tr>
+                <tr class="hover:bg-[#2C3B31]">
+                  <th scope="row" class="min-w-40 px-4 py-3 border-b border-[#3B4B41] font-normal text-left" >
+                    Administracion y Finanzas (GS)
+                  </th>
+                  <td class="px-4 py-3 border-b border-[#3B4B41] whitespace-nowrap">302</td>
+                  <td class="px-4 py-3 border-b border-[#3B4B41] whitespace-nowrap">82,6 %</td>
+                  <td class="px-4 py-3 border-b border-[#3B4B41] whitespace-nowrap">86,1 %</td>
+                </tr>
+                <tr class="hover:bg-[#2C3B31]">
+                  <th scope="row" class="min-w-40 px-4 py-3 border-b border-[#3B4B41] font-normal text-left" >
+                    Electricidad y Electronica (GM)
+                  </th>
+                  <td class="px-4 py-3 border-b border-[#3B4B41] whitespace-nowrap">220</td>
+                  <td class="px-4 py-3 border-b border-[#3B4B41] whitespace-nowrap">90,1 %</td>
+                  <td class="px-4 py-3 border-b border-[#3B4B41] whitespace-nowrap text-[#E5C76B] font-semibold" >
+                    68,2 %
+                    <span class="sr-only">
+                      : tasa de exito inferior al 70 %, requiere seguimiento.
+                    </span>
+                  </td>
+                </tr>
+                <tr class="hover:bg-[#2C3B31]">
+                  <th scope="row" class="min-w-40 px-4 py-3 border-b border-[#3B4B41] font-normal text-left" >
+                    Cuidados Auxiliares de Enfermeria (GM)
+                  </th>
+                  <td class="px-4 py-3 border-b border-[#3B4B41] whitespace-nowrap">414</td>
+                  <td class="px-4 py-3 border-b border-[#3B4B41] whitespace-nowrap">93,5 %</td>
+                  <td class="px-4 py-3 border-b border-[#3B4B41] whitespace-nowrap">85,9 %</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+      </main>
+
+      <aside
+        class="bg-[#1B2420] border-[#3B4B41] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#E5AC68] min-[992px]:border-l min-[992px]:fixed min-[992px]:inset-y-0 min-[992px]:right-0 min-[992px]:w-1/4 min-[992px]:overflow-y-auto"
+        tabindex="0"
+        id="notificaciones"
+        aria-labelledby="titulo-notificaciones"
+      >
+        <header class="p-6">
+          <h2 class="text-xl font-semibold leading-tight" id="titulo-notificaciones">Notificaciones</h2>
+          <p class="mt-2 text-sm leading-normal text-[#E5AC68]">7 nuevas · Ultimos eventos</p>
+        </header>
+        <div class="p-6">
+          <ol>
+            <li class="mb-3 p-4 bg-[#27332D] rounded-lg">
+              <span class="block mb-2 text-xs leading-normal font-medium text-[#A7C6B3]">
+                Seguimiento
+              </span>
+              <h3 class="mb-2 text-base font-semibold leading-tight">Aumento de inasistencias</h3>
+              <p class="mb-3 text-sm leading-normal text-[#C4CEC7]">
+                Administracion y Finanzas requiere revision del equipo docente.
+              </p>
+              <time class="text-[.8125rem] leading-normal text-[#C4CEC7]" datetime="2026-12-08T10:24">
+                8 dic., 10:24
+              </time>
+            </li>
+
+            <li class="mb-3 p-4 bg-[#27332D] rounded-lg">
+              <span class="block mb-2 text-xs leading-normal font-medium text-[#A7C6B3]">
+                Plazo proximo
+              </span>
+              <h3 class="mb-2 text-base font-semibold leading-tight">Cierre de evaluacion</h3>
+              <p class="mb-3 text-sm leading-normal text-[#C4CEC7]">
+                Quedan actas por revisar antes del 10 de diciembre.
+              </p>
+              <time class="text-[.8125rem] leading-normal text-[#C4CEC7]" datetime="2026-12-08T09:45">
+                8 dic., 09:45
+              </time>
+            </li>
+
+            <li class="mb-3 p-4 bg-[#27332D] rounded-lg">
+              <span class="block mb-2 text-xs leading-normal font-medium text-[#A7C6B3]">Matricula</span>
+              <h3 class="mb-2 text-base font-semibold leading-tight">Resumen publicado</h3>
+              <p class="mb-3 text-sm leading-normal text-[#C4CEC7]">
+                Ya esta disponible el resumen de matricula del curso 2026/27.
+              </p>
+              <time class="text-[.8125rem] leading-normal text-[#C4CEC7]" datetime="2026-12-08T08:57">
+                8 dic., 08:57
+              </time>
+            </li>
+
+            <li class="mb-3 p-4 bg-[#27332D] rounded-lg">
+              <span class="block mb-2 text-xs leading-normal font-medium text-[#A7C6B3]">Resultados</span>
+              <h3 class="mb-2 text-base font-semibold leading-tight">Tasa de exito actualizada</h3>
+              <p class="mb-3 text-sm leading-normal text-[#C4CEC7]">
+                Se ha incorporado el resultado del tercer trimestre.
+              </p>
+              <time class="text-[.8125rem] leading-normal text-[#C4CEC7]" datetime="2026-12-07T17:36">
+                7 dic., 17:36
+              </time>
+            </li>
+
+            <li class="mb-3 p-4 bg-[#27332D] rounded-lg">
+              <span class="block mb-2 text-xs leading-normal font-medium text-[#A7C6B3]">Grupos</span>
+              <h3 class="mb-2 text-base font-semibold leading-tight">Nuevo grupo creado</h3>
+              <p class="mb-3 text-sm leading-normal text-[#C4CEC7]">
+                Desarrollo de Aplicaciones Web tiene un nuevo grupo registrado.
+              </p>
+              <time class="text-[.8125rem] leading-normal text-[#C4CEC7]" datetime="2026-12-07T12:10">
+                7 dic., 12:10
+              </time>
+            </li>
+
+            <li class="mb-3 p-4 bg-[#27332D] rounded-lg">
+              <span class="block mb-2 text-xs leading-normal font-medium text-[#A7C6B3]">Alertas</span>
+              <h3 class="mb-2 text-base font-semibold leading-tight">Seguimiento academico</h3>
+              <p class="mb-3 text-sm leading-normal text-[#C4CEC7]">
+                Hay 7 alertas activas pendientes de revision.
+              </p>
+              <time class="text-[.8125rem] leading-normal text-[#C4CEC7]" datetime="2026-12-07T09:41">
+                7 dic., 09:41
+              </time>
+            </li>
+
+            <li class="mb-3 p-4 bg-[#27332D] rounded-lg">
+              <span class="block mb-2 text-xs leading-normal font-medium text-[#A7C6B3]">Centro</span>
+              <h3 class="mb-2 text-base font-semibold leading-tight">Informe de asistencia disponible</h3>
+              <p class="mb-3 text-sm leading-normal text-[#C4CEC7]">
+                El equipo directivo puede consultar el ultimo resumen de asistencia.
+              </p>
+              <time class="text-[.8125rem] leading-normal text-[#C4CEC7]" datetime="2026-12-07T08:30">
+                7 dic., 08:30
+              </time>
+            </li>
+          </ol>
+        </div>
+      </aside>
+    </div>
+  </body>
+</html>

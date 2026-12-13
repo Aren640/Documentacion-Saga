@@ -1,0 +1,264 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SAGE · Panel del centro</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="custom.css" />
+  </head>
+
+  <body class="bg-dark text-light">
+    <a class="saltar-contenido" href="#contenido">Saltar al contenido</a>
+
+    <div class="container-fluid p-0">
+      <div class="row g-0">
+        <aside class="col-12 col-lg-2 menu-lateral" aria-label="Menu principal">
+          <div>
+            <a class="navbar-brand" href="#contenido" aria-label="SAGE, inicio">SAGE</a>
+            <p class="nombre-centro">AulaEstudio</p>
+          </div>
+
+          <nav class="navbar navbar-dark menu-secciones" aria-label="Secciones">
+            <ul class="navbar-nav w-100 gap-2">
+              <li class="nav-item">
+                <a class="nav-link active" href="#contenido" aria-current="page">
+                  <svg class="icono icono-menu" viewBox="0 0 24 24" aria-hidden="true"
+                    fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"
+                  >
+                    <path d="m3 10 9-7 9 7M5 9v12h5v-7h4v7h5V9" />
+                  </svg>
+                  <span>Resumen</span>
+                </a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#matricula">
+                  <svg class="icono icono-menu" viewBox="0 0 24 24" aria-hidden="true"
+                    fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"
+                  >
+                    <path d="m2 8 10-5 10 5-10 5L2 8ZM6 10v7c4 3 8 3 12 0v-7M22 8v8" />
+                  </svg>
+                  <span>Matricula</span>
+                </a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#" aria-label="Asistencia, seccion simulada">
+                  <svg class="icono icono-menu" viewBox="0 0 24 24" aria-hidden="true"
+                    fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"
+                  >
+                    <rect x="3" y="5" width="18" height="16" rx="2" />
+                    <path d="M7 2v6M17 2v6M3 11h18" />
+                  </svg>
+                  <span>Asistencia</span>
+                </a>
+              </li>
+            </ul>
+          </nav>
+          <div class="usuario-conectado">
+            <svg class="icono icono-usuario" viewBox="0 0 24 24" aria-hidden="true"
+              fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"
+            >
+              <circle cx="12" cy="7" r="4" />
+              <path d="M3 22v-3a6 6 0 0 1 6-6h6a6 6 0 0 1 6 6v3" />
+            </svg>
+            <div>
+              <p class="nombre-usuario">Emilio Corbacho</p>
+              <p class="estado-usuario">
+                <span class="punto-verde" aria-hidden="true"></span>
+                Conectado
+              </p>
+            </div>
+          </div>
+        </aside>
+
+        <main class="col-12 col-lg-7 offset-lg-2 contenido-principal" id="contenido" tabindex="-1">
+          <header class="cabecera">
+            <h1 class="h2 mb-0">Panel del centro</h1>
+            <a class="boton-avisos" href="#notificaciones" aria-label="Ver notificaciones: 7 nuevas">
+              <svg class="icono" viewBox="0 0 24 24" aria-hidden="true"
+                fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"
+              >
+                <path d="M5 9a7 7 0 0 1 14 0v5l3 5H2l3-5V9ZM10 22h4M12 1V0" />
+              </svg>
+              <span class="contador-avisos" aria-hidden="true">7</span>
+            </a>
+          </header>
+
+          <section class="row g-3 mb-3" aria-label="Indicadores del centro">
+            <article class="col-12 col-md-4">
+              <div class="card bg-secondary text-light h-100">
+                <div class="card-body">
+                  <h2 class="card-title titulo-dato">Total de alumnos</h2>
+                  <p class="valor-dato mb-0">1.284</p>
+                </div>
+              </div>
+            </article>
+            <article class="col-12 col-md-4">
+              <div class="card bg-secondary text-light h-100">
+                <div class="card-body">
+                  <h2 class="card-title titulo-dato">Tasa de exito</h2>
+                  <p class="valor-dato mb-0">83,7 %</p>
+                </div>
+              </div>
+            </article>
+            <article class="col-12 col-md-4">
+              <div class="card bg-secondary text-light h-100">
+                <div class="card-body">
+                  <h2 class="card-title titulo-dato">Alertas activas</h2>
+                  <p class="valor-dato mb-0">
+                    <span class="numero-alertas">07</span>
+                  </p>
+                </div>
+              </div>
+            </article>
+          </section>
+
+          <section class="card bloque bg-secondary text-light mb-3" aria-labelledby="titulo-rendimiento">
+            <div class="card-body">
+              <h2 class="h5 mb-4" id="titulo-rendimiento">Evolucion del rendimiento</h2>
+              <figure class="mb-0">
+                <picture>
+                  <source
+                    media="(max-width: 767.98px)"
+                    srcset="assets/rendimiento-movil.svg"
+                    width="400"
+                    height="300"
+                  />
+                  <img
+                    class="img-fluid grafico"
+                    src="assets/rendimiento.svg"
+                    width="1200"
+                    height="400"
+                    alt="Exito por trimestre"
+                  />
+                </picture>
+              </figure>
+            </div>
+          </section>
+
+          <section class="card bloque bg-secondary text-light" id="matricula" aria-labelledby="titulo-ciclos">
+            <div class="card-body">
+              <h2 class="h5 mb-4" id="titulo-ciclos">Ciclos formativos</h2>
+              <div
+                class="table-responsive position-relative"
+                role="region"
+                aria-label="Matricula, asistencia y resultados por ciclo"
+                tabindex="0"
+              >
+                <table class="table tabla-ciclos mb-0">
+                  <caption class="visually-hidden">
+                    Datos simulados. Alumnado matriculado, porcentaje de asistencia y tasa de exito
+                    de cuatro ciclos formativos.
+                  </caption>
+                  <thead>
+                    <tr>
+                      <th scope="col">Ciclo formativo</th>
+                      <th scope="col" class="text-end">Alumnos (total)</th>
+                      <th scope="col" class="text-end">Asistencia</th>
+                      <th scope="col" class="text-end">Tasa de exito</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <th scope="row">Desarrollo de Aplicaciones Web (GS)</th>
+                      <td class="text-end">348</td>
+                      <td class="text-end">94,2 %</td>
+                      <td class="text-end">88,8 %</td>
+                    </tr>
+                    <tr>
+                      <th scope="row">Administracion y Finanzas (GS)</th>
+                      <td class="text-end">302</td>
+                      <td class="text-end">82,6 %</td>
+                      <td class="text-end">86,1 %</td>
+                    </tr>
+                    <tr>
+                      <th scope="row">Electricidad y Electronica (GM)</th>
+                      <td class="text-end">220</td>
+                      <td class="text-end">90,1 %</td>
+                      <td class="text-end resultado-bajo">
+                        68,2 %
+                        <span class="visually-hidden">
+                          : tasa de exito inferior al 70 %, requiere seguimiento.
+                        </span>
+                      </td>
+                    </tr>
+                    <tr>
+                      <th scope="row">Cuidados Auxiliares de Enfermeria (GM)</th>
+                      <td class="text-end">414</td>
+                      <td class="text-end">93,5 %</td>
+                      <td class="text-end">85,9 %</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </section>
+        </main>
+
+        <aside
+          class="col-12 col-lg-3 panel-avisos"
+          tabindex="0"
+          id="notificaciones"
+          aria-labelledby="titulo-notificaciones"
+        >
+          <header class="cabecera-avisos">
+            <h2 id="titulo-notificaciones">Notificaciones</h2>
+            <p class="resumen-avisos">7 nuevas · Ultimos eventos</p>
+          </header>
+          <div class="lista-avisos">
+            <ol class="notification-list list-unstyled mb-0">
+              <li class="aviso">
+                <span class="tipo-aviso">Seguimiento</span>
+                <h3>Aumento de inasistencias</h3>
+                <p>Administracion y Finanzas requiere revision del equipo docente.</p>
+                <time datetime="2026-12-08T10:24">8 dic., 10:24</time>
+              </li>
+
+              <li class="aviso">
+                <span class="tipo-aviso">Plazo proximo</span>
+                <h3>Cierre de evaluacion</h3>
+                <p>Quedan actas por revisar antes del 10 de diciembre.</p>
+                <time datetime="2026-12-08T09:45">8 dic., 09:45</time>
+              </li>
+
+              <li class="aviso">
+                <span class="tipo-aviso">Matricula</span>
+                <h3>Resumen publicado</h3>
+                <p>Ya esta disponible el resumen de matricula del curso 2026/27.</p>
+                <time datetime="2026-12-08T08:57">8 dic., 08:57</time>
+              </li>
+
+              <li class="aviso">
+                <span class="tipo-aviso">Resultados</span>
+                <h3>Tasa de exito actualizada</h3>
+                <p>Se ha incorporado el resultado del tercer trimestre.</p>
+                <time datetime="2026-12-07T17:36">7 dic., 17:36</time>
+              </li>
+
+              <li class="aviso">
+                <span class="tipo-aviso">Grupos</span>
+                <h3>Nuevo grupo creado</h3>
+                <p>Desarrollo de Aplicaciones Web tiene un nuevo grupo registrado.</p>
+                <time datetime="2026-12-07T12:10">7 dic., 12:10</time>
+              </li>
+
+              <li class="aviso">
+                <span class="tipo-aviso">Alertas</span>
+                <h3>Seguimiento academico</h3>
+                <p>Hay 7 alertas activas pendientes de revision.</p>
+                <time datetime="2026-12-07T09:41">7 dic., 09:41</time>
+              </li>
+
+              <li class="aviso">
+                <span class="tipo-aviso">Centro</span>
+                <h3>Informe de asistencia disponible</h3>
+                <p>El equipo directivo puede consultar el ultimo resumen de asistencia.</p>
+                <time datetime="2026-12-07T08:30">7 dic., 08:30</time>
+              </li>
+            </ol>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </body>
+</html>

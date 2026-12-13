@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="300" viewBox="0 0 400 300" role="img" aria-labelledby="titulo descripcion">
+    <title id="titulo">Evolución de la tasa de éxito</title>
+    <desc id="descripcion">83,1 %, 86,0 % y 83,7 % en el primer, segundo y tercer trimestre, respectivamente.</desc>
+    <rect width="400" height="300" fill="#27332D"/>
+    <path d="M58 25H385M58 63H385M58 101H385M58 139H385M58 177H385M58 215H385" fill="none" stroke="#526258"/>
+    <path d="M58 25V215H385" fill="none" stroke="#C4CEC7"/>
+    <g fill="#C4CEC7" font-family="Segoe UI, Arial, sans-serif" font-size="14" text-anchor="end">
+        <text x="48" y="30">90 %</text><text x="48" y="68">88 %</text>
+        <text x="48" y="106">86 %</text><text x="48" y="144">84 %</text>
+        <text x="48" y="182">82 %</text><text x="48" y="220">80 %</text>
+    </g>
+    <path d="m95 156.1 125-55.1" fill="none" stroke="#779C89" stroke-width="3"/>
+    <path d="m220 101 125 43.7" fill="none" stroke="#E5AC68" stroke-width="3"/>
+    <g fill="#F0F3F1" stroke="#779C89" stroke-width="2">
+        <circle cx="95" cy="156.1" r="5"/><circle cx="220" cy="101" r="5"/>
+        <circle cx="345" cy="144.7" r="5" stroke="#E5AC68"/>
+    </g>
+    <g fill="#F0F3F1" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="600" text-anchor="middle">
+        <text x="95" y="138">83,1 %</text><text x="220" y="83">86,0 %</text><text x="345" y="127" fill="#E5AC68">83,7 %</text>
+    </g>
+    <g fill="#C4CEC7" font-family="Segoe UI, Arial, sans-serif" font-size="14" text-anchor="middle">
+        <text x="95" y="251">1.º trimestre</text><text x="220" y="251">2.º trimestre</text><text x="345" y="251">3.º trimestre</text>
+    </g>
+</svg>
